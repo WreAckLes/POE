@@ -1,0 +1,458 @@
+/* Custom styles for animations and enhanced visuals (Nature-Friendly, Sunset Orange Theme) */
+body {
+    font-family: var(--font-sans);
+    color: #4B5563; /* Medium gray for general text (closer to nature tone) */
+    background-color: #F8F8F8; /* Light background */
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+    color: #374151; /* Darker gray for headings */
+    font-weight: 700;
+}
+
+a {
+    color: #FF7043; /* Sunset orange for links */
+    transition: color 0.2s ease-in-out;
+}
+a:hover {
+    color: #E65100; /* Darker orange on hover */
+}
+
+/* Hero Section Background (Scenic Nature) */
+#home {
+    background-image: url('https://i.ibb.co/hK8b1gW/sunset-nature.webp'); /* Scenic sunset nature image */
+    background-size: cover;
+    background-position: center bottom; /* Adjust to show more of the sunset */
+    position: relative;
+    background-attachment: fixed; /* Parallax effect */
+}
+#home::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent dark overlay */
+    z-index: 1;
+}
+#home > div {
+    position: relative;
+    z-index: 2;
+    color: #FFFFFF; /* White text on dark overlay */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Subtle shadow for text readability */
+}
+#home h1 {
+    color: #FFFFFF;
+}
+#home p {
+    color: #E0E0E0; /* Slightly off-white for body text */
+}
+
+
+/* Header */
+header {
+    background-color: #FF7043; /* Sunset Orange */
+    transition: background-color 0.3s ease-in-out;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* Deeper shadow */
+}
+header a {
+    color: #FFFFFF;
+    transition: color 0.2s ease-in-out;
+}
+header a:hover {
+    color: #FDD835; /* Gold/Yellow on hover */
+}
+
+/* Removed .impact-card styling as the elements are removed from HTML (kept for reference in case they are added back to other sections) */
+
+
+/* Service Cards - Enhanced Hover */
+.service-card {
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    color: #374151;
+    border-radius: 0.75rem; /* More rounded */
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+.service-card h3 {
+    color: #FF7043; /* Sunset orange for service headings */
+}
+.service-card p {
+    color: #4B5563;
+}
+/* Images within service cards should be rounded */
+.service-card img {
+    border-radius: 9999px; /* Fully rounded */
+    border: 2px solid #FF7043; /* Sunset orange border */
+}
+
+
+/* Team cards (This style is still here in case you re-add a team section, but the actual HTML is removed from About Us) */
+.team-card {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    color: #374151;
+    border-radius: 0.75rem;
+}
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+.team-card img {
+    border-radius: 0.75rem; /* Rounded corners for team images */
+    border: 2px solid #8B4513; /* Caramel brown border */
+}
+.team-card h4 {
+    color: #FF7043; /* Sunset orange for names */
+}
+.team-card p {
+    color: #8B4513; /* Caramel brown for roles */
+}
+
+
+/* Technology items */
+.tech-item {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    color: #374151;
+    border-radius: 0.75rem;
+}
+.tech-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+.tech-item p {
+    color: #FF7043; /* Sunset orange for tech names */
+}
+.tech-item img {
+     /* Adjust icon colors if they are SVG and can be styled */
+}
+
+
+/* Sponsor logos */
+.sponsor-logo {
+    filter: grayscale(100%) brightness(120%); /* Desaturate and lighten for a subtle, aged look */
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out;
+    opacity: 0.7;
+}
+.sponsor-logo:hover {
+    filter: grayscale(0%) brightness(100%); /* Full color on hover */
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+/* Budget items */
+.budget-item {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+    color: #374151;
+    border-radius: 0.75rem;
+}
+.budget-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+.budget-item h3 {
+    color: #FF7043; /* Sunset orange for budget item headings */
+}
+.budget-item p {
+    color: #4B5563;
+}
+
+/* Gallery Image Hover */
+.gallery-image {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 2px solid #8B4513; /* Caramel border for gallery images */
+}
+.gallery-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.85); /* Slightly darker overlay */
+    align-items: center;
+    justify-content: center;
+}
+.lightbox-content {
+    border-radius: 0.75rem;
+    max-width: 90%;
+    max-height: 90%;
+    display: block;
+    margin: auto;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5); /* Stronger shadow */
+}
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #F8F8F8; /* Light gray close button */
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.close-button:hover, .close-button:focus {
+    color: #FF7043; /* Sunset orange on hover */
+}
+.caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #F0F0F0; /* Lighter gray caption */
+    padding: 10px 0;
+    height: 150px;
+}
+
+/* Accordion (FAQ) */
+.accordion-header {
+    cursor: pointer;
+    padding: 1.25rem;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E0E0E0; /* Softer border */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 0.75rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    color: #374151;
+}
+.accordion-header:hover {
+    background-color: #FFF8F0; /* Very light orange on hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.accordion-header.active {
+    background-color: #FFCCBC; /* Lighter sunset orange for active */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-bottom: none;
+}
+.accordion-header .arrow {
+    transition: transform 0.3s ease;
+    color: #FF7043; /* Sunset orange arrow */
+}
+.accordion-header.active .arrow {
+    transform: rotate(90deg);
+    color: #8B4513; /* Caramel brown when active */
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding 0.5s ease-out;
+    padding: 0 1.25rem;
+    background-color: #FDF5E6; /* Sand beige for content */
+    border: 1px solid #E0E0E0;
+    border-top: none;
+    border-radius: 0 0 0.75rem 0.75rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    color: #4B5563;
+}
+.accordion-content.open {
+    max-height: 500px; /* Adjust as needed for content length */
+    padding: 1.25rem;
+}
+
+/* Form Specific Styles */
+#inquiry form, #contact form {
+    background-color: #FFFFFF;
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    color: #374151;
+}
+#inquiry label, #contact label {
+    color: #8B4513; /* Caramel brown labels */
+}
+#inquiryFormStatus, #contactFormStatus {
+    font-weight: 600;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    background-color: #E8F5E9; /* Light green */
+    border: 1px solid #A5D6A7;
+    color: #2E7D32; /* Dark green text */
+}
+#inquiryFormStatus.text-red-500, #contactFormStatus.text-red-500 {
+    background-color: #FFEBEE; /* Light red */
+    border: 1px solid #EF9A9A;
+    color: #C62828; /* Dark red text */
+}
+
+/* General button styling */
+button[type="submit"] {
+    background-color: #FF7043; /* Sunset orange */
+    font-weight: 700;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: #FFFFFF;
+}
+button[type="submit"]:hover {
+    background-color: #E65100; /* Darker orange on hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+/* Input fields */
+input[type="text"], input[type="email"], textarea {
+    background-color: #FDF5E6; /* Sand beige for inputs */
+    color: #374151;
+    border: 1px solid #D1D5DB; /* Light gray border */
+    border-radius: 0.5rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #FF7043; /* Sunset orange border on focus */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 112, 67, 0.3); /* Sunset orange glow on focus */
+}
+
+/* General Section Backgrounds */
+section {
+    background-color: #FFFFFF;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+section:nth-child(even) { /* Alternate light beige background */
+    background-color: #FDF5E6; /* Sand beige */
+}
+/* About Us specific styles (adjusted for new theme) */
+#about .bg-green-50 {
+    background-color: #FFECB3; /* Lighter caramel brown/creamy for Vision & Mission box */
+    color: #374151;
+}
+#about p.text-gray-600 {
+    color: #4B5563; /* Medium gray for readability */
+}
+
+
+/* Footer */
+footer {
+    background-color: #374151; /* Dark gray/forest dark */
+    color: #E5E7EB;
+}
+footer a {
+    color: #FF7043; /* Sunset orange links */
+}
+footer a:hover {
+    color: #FDD835; /* Gold/Yellow on hover */
+}
+
+/* Modal specific CSS (Nature-Friendly Theme) */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75); /* Darker transparent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.modal-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background-color: #FDF5E6; /* Sand beige background for content */
+    padding: 2.5rem;
+    border-radius: 1rem; /* More rounded */
+    max-width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); /* Stronger shadow */
+    border: 2px solid #FF7043; /* Sunset orange border */
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    color: #374151; /* Darker text */
+}
+
+.modal-overlay.open .modal-content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: #8B4513; /* Caramel brown close button */
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+.modal-close-button:hover {
+    color: #FF7043; /* Sunset orange on hover */
+}
+
+.modal-content h1, .modal-content h2, .modal-content h3 {
+    color: #FF7043; /* Sunset orange for headings within modals */
+    margin-bottom: 0.75rem;
+}
+.modal-content p, .modal-content ul, .modal-content ul li {
+    color: #4B5563; /* Medium gray for readability */
+}
+.modal-content a {
+    color: #8B4513; /* Caramel brown for links */
+    text-decoration: underline;
+}
+.modal-content a:hover {
+    color: #FF7043;
+}
+
+/* Back to Top Button */
+#backToTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    font-size: 22px; /* Slightly larger */
+    border: none;
+    outline: none;
+    background-color: #FF7043; /* Sunset orange background */
+    color: white;
+    cursor: pointer;
+    padding: 12px 18px; /* Slightly larger padding */
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s, opacity 0.3s, transform 0.2s;
+}
+
+#backToTopBtn:hover {
+    background-color: #E65100; /* Darker orange on hover */
+    opacity: 0.9;
+    transform: translateY(-3px); /* Slight lift on hover */
+}
