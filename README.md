@@ -1,14 +1,39 @@
-# Good for People — Community Impact Website
+# Good for People — Community Organisation Website (POE)
 
-A static multi-page website prototype for a community-focused organisation concept. The pages present its mission, services, team, sponsors, budget, gallery, frequently asked questions, and contact/inquiry information.
+**Mission:** communicate a community-focused organisation's work in a way that is understandable, welcoming, and accountable.
 
-## Project contents
+**Purpose:** present the organisation's identity, programmes, team, partners, resources, and contact information in one coherent website. The concept emphasises transparency: visitors should be able to understand what the organisation says it does, who is involved, and how to make contact.
 
-- `home.html` — current homepage and main entry point.
+## Intended audience
+
+Community members, prospective volunteers, supporters, partner organisations, and people seeking information about the organisation's programmes.
+
+## What the website is intended to communicate
+
+- The organisation's mission and services.
+- Its team, sponsors, and partners.
+- Programme information and gallery content.
+- Budget and resource information as presented in the academic concept.
+- Frequently asked questions and contact/enquiry routes.
+
+## Current implementation
+
+This is a static multi-page academic website prototype built with HTML, CSS, JavaScript, Tailwind CSS via CDN, and externally hosted visual assets.
+
+- `home.html` — homepage and main entry point.
 - `about us.html`, `services.html`, `ourteam.html`, `our sponsors and partners.html` — supporting information pages.
-- `project budget.html`, `tools used.html`, `FAQ.html`, `gallery.html`, `contact us.html`, and `inquiry.html` — additional content pages.
+- `project budget.html`, `tools used.html`, `FAQ.html`, `gallery.html`, `contact us.html`, and `inquiry.html` — additional pages.
 - `style.css` — shared stylesheet.
-- Image assets — visual content used by the pages.
+
+## Delivery roadmap
+
+| Stage | Intended outcome | Completion evidence |
+| --- | --- | --- |
+| 1. Content and navigation audit | Make the information architecture consistent. | Every page has clear navigation, current content, and no broken internal links. |
+| 2. Accessibility and responsive design | Make the site usable across devices and input methods. | Keyboard navigation, readable contrast, semantic structure, and mobile layout checks. |
+| 3. Credible organisational information | Separate verified facts from illustrative academic content. | Sources, dates, permissions, and clear attribution for published claims and images. |
+| 4. Working contact journey | Allow visitors to submit enquiries safely. | Validated form connected to an approved backend or form service, with privacy notice. |
+| 5. Publication readiness | Prepare the site for responsible public use. | Tested deployment, content approval, privacy review, and maintenance ownership. |
 
 ## Run locally
 
@@ -16,12 +41,12 @@ A static multi-page website prototype for a community-focused organisation conce
 2. Open `home.html` in a modern browser.
 3. Navigate between the pages using the site's links.
 
-The project uses HTML, CSS, JavaScript, Tailwind CSS via CDN, and externally hosted visual assets. An internet connection is required for the external CDN, fonts, and remote images.
+An internet connection is required for external CDN, fonts, and remote images.
 
 ## Scope and limitations
 
-This is a front-end academic website prototype. It does not include a server-side application, database, verified donation processing, or a working inquiry backend. Content about organisational activities and impact should be treated as website demonstration content, not independently verified reporting. No annual-report PDF is currently included in the repository.
+There is no server-side application, database, verified donation processing, or working enquiry backend. Organisational activity and impact content should be treated as demonstration content, not independently verified reporting. No annual-report PDF is currently included.
 
 ## Project status
 
-**Static website prototype / academic project.**
+**Static academic website prototype.** The project demonstrates information presentation and front-end implementation; it does not currently operate as a live community organisation service.
