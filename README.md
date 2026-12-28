@@ -1,3 +1,11 @@
+![GOOD FOR PEOPLE](https://capsule-render.vercel.app/api?type=waving&height=190&color=0%3A172554%2C100%3A2563eb&text=GOOD%20FOR%20PEOPLE&fontColor=ffffff&fontSize=32&fontAlignY=36&desc=Community%20organisation%20website%20%C2%B7%20Academic%20prototype&descAlignY=58&descSize=14)
+
+<p align="center"><img src="https://img.shields.io/badge/PROJECT%20STATUS-STATIC%2520ACADEMIC%2520PROTOTYPE-blueviolet?style=for-the-badge" alt="Project status" /> <img src="https://img.shields.io/github/last-commit/WreAckLes/POE?style=for-the-badge&color=0ea5e9" alt="Last commit" /></p>
+
+<p align="center"><strong>HTML · CSS · JavaScript · Tailwind CSS</strong></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" alt="Technology stack" /></p>
+
+---
 # Good for People — Community Organisation Website (POE)
 
 **Mission:** communicate a community-focused organisation's work in a way that is understandable, welcoming, and accountable.
