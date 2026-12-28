@@ -20,10 +20,14 @@ Community members, prospective volunteers, supporters, partner organisations, an
 
 This is a static multi-page academic website prototype built with HTML, CSS, JavaScript, Tailwind CSS via CDN, and externally hosted visual assets.
 
-- `home.html` — homepage and main entry point.
-- `about us.html`, `services.html`, `ourteam.html`, `our sponsors and partners.html` — supporting information pages.
-- `project budget.html`, `tools used.html`, `FAQ.html`, `gallery.html`, `contact us.html`, and `inquiry.html` — additional pages.
-- `style.css` — shared stylesheet.
+- home.html — homepage and main entry point.
+- about us.html, services.html, ourteam.html, our sponsors and partners.html — supporting information pages.
+- project budget.html, tools used.html, FAQ.html, gallery.html, contact us.html, and inquiry.html — additional pages.
+- style.css — shared stylesheet.
+
+## Project structure
+
+The repository root contains the HTML pages, shared style.css file, and image assets used by the static prototype. The home page is home.html. There is no server-side source tree or database layer.
 
 ## Delivery roadmap
 
@@ -38,7 +42,7 @@ This is a static multi-page academic website prototype built with HTML, CSS, Jav
 ## Run locally
 
 1. Clone or download this repository.
-2. Open `home.html` in a modern browser.
+2. Open home.html in a modern browser.
 3. Navigate between the pages using the site's links.
 
 An internet connection is required for external CDN, fonts, and remote images.
@@ -46,6 +50,14 @@ An internet connection is required for external CDN, fonts, and remote images.
 ## Scope and limitations
 
 There is no server-side application, database, verified donation processing, or working enquiry backend. Organisational activity and impact content should be treated as demonstration content, not independently verified reporting. No annual-report PDF is currently included.
+
+## Contributing
+
+Open an issue with the page, content, navigation path, or accessibility concern being addressed. Keep changes focused, test affected links and layouts in a browser, and provide sources or permissions for factual claims and images. Do not present illustrative impact figures as verified organisational reporting.
+
+## Licence
+
+No licence file is currently present. All rights remain with the respective rights holders; do not assume permission to reuse or redistribute this project until a licence is added.
 
 ## Project status
 
