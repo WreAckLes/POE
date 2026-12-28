@@ -62,3 +62,11 @@ No licence file is currently present. All rights remain with the respective righ
 ## Project status
 
 **Static academic website prototype.** The project demonstrates information presentation and front-end implementation; it does not currently operate as a live community organisation service.
+
+## Project documentation
+
+- [Mission](MISSION.md) — purpose, audience and success criteria.
+- [Roadmap](ROADMAP.md) — staged priorities and acceptance criteria.
+- [Architecture](ARCHITECTURE.md) — current technical baseline and proposed direction.
+- [Changelog](CHANGELOG.md) — verified project changes.
+- [Contributing](CONTRIBUTING.md) — contribution and verification guidance.
